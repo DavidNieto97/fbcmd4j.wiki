@@ -39,7 +39,7 @@ Cliente de Facebook en CLI que realiza lo siguiente:
 
 -Publicar links en la Biografía del usuario.
 # **Diagrama**
-![](https://ibb.co/y8Zwvrv)
+https://ibb.co/y8Zwvrv
 # **Créditos**
 Autor: David Leonardo Nieto Martinez.
 
