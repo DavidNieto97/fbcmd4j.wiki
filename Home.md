@@ -38,7 +38,8 @@ Cliente de Facebook en CLI que realiza lo siguiente:
 -Publicar estados en la Biografía del usuario.
 
 -Publicar links en la Biografía del usuario.
-
+# **Diagrama**
+![](https://ibb.co/y8Zwvrv)
 # **Créditos**
 Autor: David Leonardo Nieto Martinez.
 
