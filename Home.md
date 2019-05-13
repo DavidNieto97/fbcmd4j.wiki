@@ -1,6 +1,6 @@
 # **VERSION 1.1**
 
-# **fbcmd4j**
+fbcmd4j
 Cliente de Facebook en Lineas de Comando (CLI) hecho en Java.
 
 Evidencia de Computacion en Java.
