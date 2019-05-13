@@ -40,7 +40,7 @@ Cliente de Facebook en CLI que realiza lo siguiente:
 
 -Publicar links en la Biografía del usuario.
 
-**# Créditos**
+# **Créditos**
 Autor: David Leonardo Nieto Martinez.
 
 Curso: Computacion en Java.
