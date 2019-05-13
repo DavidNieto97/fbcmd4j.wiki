@@ -1,11 +1,11 @@
-**VERSION 1.1**
+# **VERSION 1.1**
 
-fbcmd4j
+# **fbcmd4j**
 Cliente de Facebook en Lineas de Comando (CLI) hecho en Java.
 
 Evidencia de Computacion en Java.
 
-**Instalación**
+# **Instalación**
 Descargar el cliente desde el link del repositorio: https://github.com/DavidNieto97/fbcmd4j.
 
 Antes de descargar y usar, verificar que el sistema operativo (OS) cuente con Java 8 o superior y JDK version 1.8.0._201.
@@ -53,5 +53,5 @@ Profesor: Armando Isaac Ruiz Garcia.
 
 Universidad: Tecmilenio Campus LasTorres.
 
-Licencia
+# **Licencia**
 Apache License 2.0
