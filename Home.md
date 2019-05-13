@@ -1,4 +1,4 @@
-VERSION 1.0
+VERSION 1.1
 
 fbcmd4j
 Cliente de Facebook en Lineas de Comando (CLI) hecho en Java.
@@ -12,13 +12,22 @@ Antes de descargar y usar, verificar que el sistema operativo (OS) cuente con Ja
 
 Abrir el buscador del OS y buscar "CMD" o "Command Prompt".
 
-Cambiar la direccion del directorio, en donde este el Java JDK instalado ejemplo: C:\Users[Nombre del usuario]>cd C:\Program Files\Java\jdk1.8.0_201\bin
+Cambiar la direccion del directorio, en donde haya trabajado en projectos de eclipse java, ej: C:\Users\david\eclipse-workspace\fbcmd4j
 
-Se Ingresa: cd C:\Program Files\Java\jdk1.8.0_201\bin
-
-Se compila iniciando la linea de la siguiente forma: java -cp . [Nombre del archivo]
+Se Ingresa: cd C:\Users\david\eclipse-workspace\fbcmd4j
 
 Correr/ejecutar el archivo luego con: java -jar [Nombre del archivo].jar
+Siendo este java -jar fbcmd4j_Ejecutable.jar
+
+Antes que esto se debe de acceder archivo de fbcmd4j.properties en java eclipse
+en oauth.accessToken poner el siguiente token:
+EAAIwWR8bZCV8BAGpRx415KS0mkQfrmSCKKj298v9i5jZANdPvbx9SQTbVqgTjSt2fkhuYHZAZBYV1L8tja7Jj5ZAX8RZAfOkFuHSgCZBUOMw7mX1gS7tc1xAwCJWxgRASWWj8uSNepigj81G6ag7X1ry9mBUKZBOfNcWke5HQg0F5BDlNgGEvb2d2hZAZBqbe6ZCPEZD
+
+Este es un token temporal que se tiene que renovar para que funcione el programa.
+
+Tambien asegurarse que las librerias esten funcionando en el build path.
+Tutorial para configurar build path java Eclipse:
+http://www.oxfordmathcenter.com/drupal7/node/44
 
 Uso
 Cliente de Facebook en CLI que realiza lo siguiente:
@@ -46,5 +55,3 @@ Universidad: Tecmilenio Campus LasTorres.
 
 Licencia
 Apache License 2.0
-
-Informacion sobre la licencia: (Link a poner al tener la licencia).
