@@ -1,11 +1,11 @@
-VERSION 1.1
+**VERSION 1.1**
 
 fbcmd4j
 Cliente de Facebook en Lineas de Comando (CLI) hecho en Java.
 
 Evidencia de Computacion en Java.
 
-Instalación
+**Instalación**
 Descargar el cliente desde el link del repositorio: https://github.com/DavidNieto97/fbcmd4j.
 
 Antes de descargar y usar, verificar que el sistema operativo (OS) cuente con Java 8 o superior y JDK version 1.8.0._201.
@@ -29,7 +29,7 @@ Tambien asegurarse que las librerias esten funcionando en el build path.
 Tutorial para configurar build path java Eclipse:
 http://www.oxfordmathcenter.com/drupal7/node/44
 
-Uso
+# **Uso**
 Cliente de Facebook en CLI que realiza lo siguiente:
 
 -Obtener NewsFeed de usuario y guardar determinado número de publicaciones como texto.
@@ -40,7 +40,7 @@ Cliente de Facebook en CLI que realiza lo siguiente:
 
 -Publicar links en la Biografía del usuario.
 
-Créditos
+**# Créditos**
 Autor: David Leonardo Nieto Martinez.
 
 Curso: Computacion en Java.
